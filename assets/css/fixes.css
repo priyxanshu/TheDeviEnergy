@@ -1,0 +1,2 @@
+:root{color-scheme:light}
+@media (max-width:1100px){.center h1 > span[style*="font-size"]{font-size:inherit !important}}
